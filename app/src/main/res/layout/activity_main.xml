@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingLeft="16dp"
+            android:paddingTop="14dp"
+            android:paddingRight="16dp"
+            android:paddingBottom="16dp">
+
+            <!-- Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <FrameLayout
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_brand">
+
+                    <ImageView
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_brand" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="11dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="信号锁频"
+                        android:textColor="@color/text_primary"
+                        android:textSize="24sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvDevice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btnRefresh"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_circle_btn"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:text="↻"
+                    android:textColor="@color/primary"
+                    android:textSize="21sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Root / error banner -->
+            <TextView
+                android:id="@+id/tvRootStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_banner_error"
+                android:lineSpacingExtra="2dp"
+                android:padding="12dp"
+                android:textColor="@color/danger"
+                android:textSize="13sp"
+                android:visibility="gone" />
+
+            <!-- Serving cell card -->
+            <LinearLayout style="@style/Card">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvOperator"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="—"
+                        android:textColor="@color/text_primary"
+                        android:textSize="23sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvNetType"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_pill"
+                        android:paddingLeft="12dp"
+                        android:paddingTop="5dp"
+                        android:paddingRight="12dp"
+                        android:paddingBottom="5dp"
+                        android:text="—"
+                        android:textColor="@color/primary"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvServingNote"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:lineSpacingExtra="2dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal">
+
+                    <LinearLayout style="@style/StatTile">
+                        <TextView
+                            android:id="@+id/tvRsrpValue"
+                            style="@style/StatValue"
+                            android:text="—" />
+                        <TextView
+                            style="@style/StatLabel"
+                            android:text="RSRP · dBm" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        style="@style/StatTile"
+                        android:layout_marginLeft="8dp">
+                        <TextView
+                            android:id="@+id/tvSinrValue"
+                            style="@style/StatValue"
+                            android:text="—" />
+                        <TextView
+                            style="@style/StatLabel"
+                            android:text="SINR · dB" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        style="@style/StatTile"
+                        android:layout_marginLeft="8dp">
+                        <TextView
+                            android:id="@+id/tvRsrqValue"
+                            style="@style/StatValue"
+                            android:text="—" />
+                        <TextView
+                            style="@style/StatLabel"
+                            android:text="RSRQ · dB" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    style="@style/InfoRow"
+                    android:layout_marginTop="8dp">
+                    <TextView style="@style/InfoLabel" android:text="频段" />
+                    <TextView
+                        android:id="@+id/tvBand"
+                        style="@style/InfoValue"
+                        android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="频点" />
+                    <TextView
+                        android:id="@+id/tvArfcn"
+                        style="@style/InfoValue"
+                        android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="带宽" />
+                    <TextView
+                        android:id="@+id/tvBandwidth"
+                        style="@style/InfoValue"
+                        android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="PCI" />
+                    <TextView
+                        android:id="@+id/tvPci"
+                        style="@style/InfoValue"
+                        android:text="—" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Band / cell scan & recommendation card -->
+            <LinearLayout style="@style/Card">
+
+                <TextView
+                    style="@style/CardTitle"
+                    android:text="频段推荐 · 实测优先" />
+
+                <LinearLayout
+                    android:id="@+id/strategyBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal" />
+
+                <TextView
+                    android:id="@+id/tvStrategyDesc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <LinearLayout
+                    android:id="@+id/recBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="vertical" />
+
+                <Button
+                    android:id="@+id/btnUseRecommend"
+                    style="@style/Btn.Primary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="一键按推荐锁定频段（组合）" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="频段排行（策略先验 + 本机实测）"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/bandStatBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="小区明细（服务小区 + 邻区）"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/cellListBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/tvCellNote"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:lineSpacingExtra="2dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- Modem band limitation card -->
+            <LinearLayout style="@style/Card">
+
+                <TextView
+                    style="@style/CardTitle"
+                    android:text="当前频段限制（基带）" />
+
+                <LinearLayout
+                    style="@style/InfoRow"
+                    android:layout_marginTop="8dp">
+                    <TextView style="@style/InfoLabel" android:text="4G LTE" />
+                    <TextView
+                        android:id="@+id/tvSspLte"
+                        style="@style/InfoValueList"
+                        android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="5G SA" />
+                    <TextView
+                        android:id="@+id/tvSspNrSa"
+                        style="@style/InfoValueList"
+                        android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="5G NSA" />
+                    <TextView
+                        android:id="@+id/tvSspNrNsa"
+                        style="@style/InfoValueList"
+                        android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="5G 模式" />
+                    <TextView
+                        android:id="@+id/tvSspMode"
+                        style="@style/InfoValueList"
+                        android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="网络制式" />
+                    <TextView
+                        android:id="@+id/tvSspRat"
+                        style="@style/InfoValueList"
+                        android:text="—" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Cell lock card -->
+            <LinearLayout style="@style/Card">
+
+                <TextView
+                    style="@style/CardTitle"
+                    android:text="频点 / 小区锁定" />
+
+                <LinearLayout
+                    style="@style/InfoRow"
+                    android:layout_marginTop="8dp">
+                    <TextView style="@style/InfoLabel" android:text="4G LTE" />
+                    <TextView
+                        android:id="@+id/tvLteLock"
+                        style="@style/InfoValueList"
+                        android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="5G NR" />
+                    <TextView
+                        android:id="@+id/tvNrLock"
+                        style="@style/InfoValueList"
+                        android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="上次锁定" />
+                    <TextView
+                        android:id="@+id/tvLastLock"
+                        style="@style/InfoValueList"
+                        android:text="—" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Device & diagnostics card -->
+            <LinearLayout style="@style/Card">
+
+                <TextView
+                    style="@style/CardTitle"
+                    android:text="设备与诊断" />
+
+                <LinearLayout
+                    style="@style/InfoRow"
+                    android:layout_marginTop="8dp">
+                    <TextView style="@style/InfoLabel" android:text="机型" />
+                    <TextView android:id="@+id/tvDiagModel" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="系统" />
+                    <TextView android:id="@+id/tvDiagAndroid" style="@style/InfoValue" android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="芯片" />
+                    <TextView android:id="@+id/tvDiagSoc" style="@style/InfoValueList" android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="运营商" />
+                    <TextView android:id="@+id/tvDiagCarrier" style="@style/InfoValueList" android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="Root 状态" />
+                    <TextView android:id="@+id/tvDiagRoot" style="@style/InfoValue" android:text="检测中…" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/InfoRow">
+                    <TextView style="@style/InfoLabel" android:text="锁频通道" />
+                    <TextView android:id="@+id/tvDiagChannel" style="@style/InfoValueList" android:text="—" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Quick action tiles -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/btnBandLock"
+                    style="@style/ActionTile">
+                    <FrameLayout
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_icon_mint">
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_nav_band"
+                            android:tint="@color/mint_text" />
+                    </FrameLayout>
+                    <TextView style="@style/ActionTitle" android:text="频段锁定" />
+                    <TextView style="@style/ActionSub" android:text="4G / 5G 白名单" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/btnCellLock"
+                    style="@style/ActionTile"
+                    android:layout_marginLeft="10dp">
+                    <FrameLayout
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_icon_blue">
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_nav_cell"
+                            android:tint="@color/primary" />
+                    </FrameLayout>
+                    <TextView style="@style/ActionTitle" android:text="频点锁定" />
+                    <TextView style="@style/ActionSub" android:text="EARFCN · PCI" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/btnSpeedTest"
+                    style="@style/ActionTile">
+                    <FrameLayout
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_icon_violet">
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_speed"
+                            android:tint="@color/violet_text" />
+                    </FrameLayout>
+                    <TextView style="@style/ActionTitle" android:text="一键测速" />
+                    <TextView style="@style/ActionSub" android:text="当前频段吞吐实测" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/btnExportReport"
+                    style="@style/ActionTile"
+                    android:layout_marginLeft="10dp">
+                    <FrameLayout
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_icon_blue">
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_export"
+                            android:tint="@color/primary" />
+                    </FrameLayout>
+                    <TextView style="@style/ActionTitle" android:text="导出报告" />
+                    <TextView style="@style/ActionSub" android:text="下载 / SignalLock" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/btnReset"
+                    style="@style/ActionTile">
+                    <FrameLayout
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_icon_amber">
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_action_reset"
+                            android:tint="@color/amber_text" />
+                    </FrameLayout>
+                    <TextView style="@style/ActionTitle" android:text="恢复默认" />
+                    <TextView style="@style/ActionSub" android:text="解除频段限制" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/btnLogs"
+                    style="@style/ActionTile"
+                    android:layout_marginLeft="10dp">
+                    <FrameLayout
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_icon_violet">
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_nav_log"
+                            android:tint="@color/violet_text" />
+                    </FrameLayout>
+                    <TextView style="@style/ActionTitle" android:text="运行日志" />
+                    <TextView style="@style/ActionSub" android:text="QMI 调用记录" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp"
+                android:text="通过 KernelSU Root 向基带发送 QMI 指令\n锁定仅本次生效，重启手机自动恢复默认"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="12dp"
+        android:paddingTop="2dp"
+        android:paddingRight="12dp"
+        android:paddingBottom="10dp">
+
+        <LinearLayout
+            android:id="@+id/bottomNav"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_bottom_nav"
+            android:elevation="6dp"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <TextView
+                android:id="@+id/navHome"
+                style="@style/NavItem"
+                android:drawableTop="@drawable/ic_nav_home"
+                android:text="首页" />
+
+            <TextView
+                android:id="@+id/navBand"
+                style="@style/NavItem"
+                android:drawableTop="@drawable/ic_nav_band"
+                android:text="频段" />
+
+            <TextView
+                android:id="@+id/navCell"
+                style="@style/NavItem"
+                android:drawableTop="@drawable/ic_nav_cell"
+                android:text="频点" />
+
+            <TextView
+                android:id="@+id/navLog"
+                style="@style/NavItem"
+                android:drawableTop="@drawable/ic_nav_log"
+                android:text="日志" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

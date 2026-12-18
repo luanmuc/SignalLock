@@ -1,0 +1,533 @@
+{
+  "schema": 3,
+  "version": "2026.12-r1",
+  "note": "band tables follow 3GPP TS 36.101 (LTE) / TS 38.104 (NR). earfcn_lo is the EARFCN offset N_Offs-DL of the band. nrarfcn ranges are FR1 unless noted.",
+  "lte": [
+    {"b": 1,  "name": "2100", "duplex": "FDD", "dl_low": 2110.0, "earfcn_lo": 0,     "earfcn_hi": 599,   "max_bw": 20},
+    {"b": 2,  "name": "1900", "duplex": "FDD", "dl_low": 1930.0, "earfcn_lo": 600,   "earfcn_hi": 1199,  "max_bw": 20},
+    {"b": 3,  "name": "1800", "duplex": "FDD", "dl_low": 1805.0, "earfcn_lo": 1200,  "earfcn_hi": 1949,  "max_bw": 20},
+    {"b": 4,  "name": "1700/2100", "duplex": "FDD", "dl_low": 2110.0, "earfcn_lo": 1950, "earfcn_hi": 2399, "max_bw": 20},
+    {"b": 5,  "name": "850", "duplex": "FDD", "dl_low": 869.0,  "earfcn_lo": 2400,  "earfcn_hi": 2649,  "max_bw": 10},
+    {"b": 7,  "name": "2600", "duplex": "FDD", "dl_low": 2620.0, "earfcn_lo": 2750,  "earfcn_hi": 3449,  "max_bw": 20},
+    {"b": 8,  "name": "900", "duplex": "FDD", "dl_low": 925.0,  "earfcn_lo": 3450,  "earfcn_hi": 3799,  "max_bw": 10},
+    {"b": 12, "name": "700", "duplex": "FDD", "dl_low": 729.0,  "earfcn_lo": 5010,  "earfcn_hi": 5179,  "max_bw": 10},
+    {"b": 13, "name": "700", "duplex": "FDD", "dl_low": 746.0,  "earfcn_lo": 5180,  "earfcn_hi": 5279,  "max_bw": 10},
+    {"b": 14, "name": "700", "duplex": "FDD", "dl_low": 758.0,  "earfcn_lo": 5280,  "earfcn_hi": 5379,  "max_bw": 10},
+    {"b": 17, "name": "700", "duplex": "FDD", "dl_low": 734.0,  "earfcn_lo": 5730,  "earfcn_hi": 5849,  "max_bw": 10},
+    {"b": 18, "name": "850", "duplex": "FDD", "dl_low": 860.0,  "earfcn_lo": 5850,  "earfcn_hi": 5999,  "max_bw": 15},
+    {"b": 19, "name": "850", "duplex": "FDD", "dl_low": 875.0,  "earfcn_lo": 6000,  "earfcn_hi": 6149,  "max_bw": 15},
+    {"b": 20, "name": "800", "duplex": "FDD", "dl_low": 791.0,  "earfcn_lo": 6150,  "earfcn_hi": 6449,  "max_bw": 20},
+    {"b": 21, "name": "1500", "duplex": "FDD", "dl_low": 1495.0, "earfcn_lo": 6450, "earfcn_hi": 6599,  "max_bw": 15},
+    {"b": 25, "name": "1900", "duplex": "FDD", "dl_low": 1930.0, "earfcn_lo": 8040,  "earfcn_hi": 8689,  "max_bw": 20},
+    {"b": 26, "name": "850", "duplex": "FDD", "dl_low": 859.0,  "earfcn_lo": 8690,  "earfcn_hi": 9039,  "max_bw": 15},
+    {"b": 28, "name": "700", "duplex": "FDD", "dl_low": 758.0,  "earfcn_lo": 9210,  "earfcn_hi": 9659,  "max_bw": 20},
+    {"b": 30, "name": "2300", "duplex": "FDD", "dl_low": 2350.0, "earfcn_lo": 9770,  "earfcn_hi": 9869,  "max_bw": 10},
+    {"b": 32, "name": "1500", "duplex": "SDN", "dl_low": 1452.0, "earfcn_lo": 9920,  "earfcn_hi": 10359, "max_bw": 20},
+    {"b": 34, "name": "2000", "duplex": "TDD", "dl_low": 2010.0, "earfcn_lo": 36200, "earfcn_hi": 36349, "max_bw": 15},
+    {"b": 38, "name": "2600", "duplex": "TDD", "dl_low": 2570.0, "earfcn_lo": 37750, "earfcn_hi": 38249, "max_bw": 20},
+    {"b": 39, "name": "1900", "duplex": "TDD", "dl_low": 1880.0, "earfcn_lo": 38250, "earfcn_hi": 38649, "max_bw": 20},
+    {"b": 40, "name": "2300", "duplex": "TDD", "dl_low": 2300.0, "earfcn_lo": 38650, "earfcn_hi": 39649, "max_bw": 20},
+    {"b": 41, "name": "2500", "duplex": "TDD", "dl_low": 2496.0, "earfcn_lo": 39650, "earfcn_hi": 41589, "max_bw": 20},
+    {"b": 42, "name": "3500", "duplex": "TDD", "dl_low": 3400.0, "earfcn_lo": 41590, "earfcn_hi": 43589, "max_bw": 20},
+    {"b": 43, "name": "3700", "duplex": "TDD", "dl_low": 3600.0, "earfcn_lo": 43590, "earfcn_hi": 45589, "max_bw": 20},
+    {"b": 46, "name": "5200", "duplex": "TDD", "dl_low": 5150.0, "earfcn_lo": 46790, "earfcn_hi": 54539, "max_bw": 20},
+    {"b": 48, "name": "3500", "duplex": "TDD", "dl_low": 3550.0, "earfcn_lo": 55240, "earfcn_hi": 56739, "max_bw": 20},
+    {"b": 66, "name": "1700/2100", "duplex": "FDD", "dl_low": 2110.0, "earfcn_lo": 66436, "earfcn_hi": 67335, "max_bw": 20},
+    {"b": 71, "name": "600", "duplex": "FDD", "dl_low": 617.0,  "earfcn_lo": 68586, "earfcn_hi": 68935, "max_bw": 20}
+  ],
+  "nr": [
+    {"b": 1,   "name": "2100", "duplex": "FDD", "f_low": 2110, "f_high": 2170, "nrarfcn_lo": 422000, "nrarfcn_hi": 434000, "max_bw": 20},
+    {"b": 2,   "name": "1900", "duplex": "FDD", "f_low": 1930, "f_high": 1990, "nrarfcn_lo": 386000, "nrarfcn_hi": 398000, "max_bw": 20},
+    {"b": 3,   "name": "1800", "duplex": "FDD", "f_low": 1805, "f_high": 1880, "nrarfcn_lo": 361000, "nrarfcn_hi": 376000, "max_bw": 30},
+    {"b": 5,   "name": "850",  "duplex": "FDD", "f_low": 869,  "f_high": 894,  "nrarfcn_lo": 173800, "nrarfcn_hi": 178800, "max_bw": 20},
+    {"b": 7,   "name": "2600", "duplex": "FDD", "f_low": 2620, "f_high": 2690, "nrarfcn_lo": 524000, "nrarfcn_hi": 538000, "max_bw": 20},
+    {"b": 8,   "name": "900",  "duplex": "FDD", "f_low": 925,  "f_high": 960,  "nrarfcn_lo": 185000, "nrarfcn_hi": 192000, "max_bw": 20},
+    {"b": 12,  "name": "700",  "duplex": "FDD", "f_low": 729,  "f_high": 746,  "nrarfcn_lo": 145800, "nrarfcn_hi": 149200, "max_bw": 15},
+    {"b": 13,  "name": "700",  "duplex": "FDD", "f_low": 746,  "f_high": 756,  "nrarfcn_lo": 149200, "nrarfcn_hi": 151200, "max_bw": 10},
+    {"b": 20,  "name": "800",  "duplex": "FDD", "f_low": 791,  "f_high": 821,  "nrarfcn_lo": 158200, "nrarfcn_hi": 164200, "max_bw": 20},
+    {"b": 25,  "name": "1900", "duplex": "FDD", "f_low": 1930, "f_high": 1995, "nrarfcn_lo": 386000, "nrarfcn_hi": 399000, "max_bw": 40},
+    {"b": 26,  "name": "850",  "duplex": "FDD", "f_low": 859,  "f_high": 894,  "nrarfcn_lo": 171800, "nrarfcn_hi": 178800, "max_bw": 20},
+    {"b": 28,  "name": "700",  "duplex": "FDD", "f_low": 758,  "f_high": 803,  "nrarfcn_lo": 151600, "nrarfcn_hi": 160600, "max_bw": 30},
+    {"b": 30,  "name": "2300", "duplex": "FDD", "f_low": 2350, "f_high": 2360, "nrarfcn_lo": 470000, "nrarfcn_hi": 472000, "max_bw": 10},
+    {"b": 38,  "name": "2600", "duplex": "TDD", "f_low": 2570, "f_high": 2620, "nrarfcn_lo": 514000, "nrarfcn_hi": 524000, "max_bw": 20},
+    {"b": 39,  "name": "1900", "duplex": "TDD", "f_low": 1880, "f_high": 1920, "nrarfcn_lo": 376000, "nrarfcn_hi": 384000, "max_bw": 40},
+    {"b": 40,  "name": "2300", "duplex": "TDD", "f_low": 2300, "f_high": 2400, "nrarfcn_lo": 460000, "nrarfcn_hi": 480000, "max_bw": 100},
+    {"b": 41,  "name": "2500", "duplex": "TDD", "f_low": 2496, "f_high": 2690, "nrarfcn_lo": 499200, "nrarfcn_hi": 537999, "max_bw": 100},
+    {"b": 48,  "name": "3500", "duplex": "TDD", "f_low": 3550, "f_high": 3700, "nrarfcn_lo": 636667, "nrarfcn_hi": 646666, "max_bw": 100},
+    {"b": 66,  "name": "1700/2100", "duplex": "FDD", "f_low": 2110, "f_high": 2200, "nrarfcn_lo": 422000, "nrarfcn_hi": 440000, "max_bw": 40},
+    {"b": 71,  "name": "600",  "duplex": "FDD", "f_low": 617,  "f_high": 652,  "nrarfcn_lo": 123400, "nrarfcn_hi": 130400, "max_bw": 35},
+    {"b": 77,  "name": "3300-4200", "duplex": "TDD", "f_low": 3300, "f_high": 4200, "nrarfcn_lo": 620000, "nrarfcn_hi": 680000, "max_bw": 100},
+    {"b": 78,  "name": "3500", "duplex": "TDD", "f_low": 3300, "f_high": 3800, "nrarfcn_lo": 620000, "nrarfcn_hi": 653333, "max_bw": 100},
+    {"b": 79,  "name": "4700", "duplex": "TDD", "f_low": 4400, "f_high": 5000, "nrarfcn_lo": 693334, "nrarfcn_hi": 733333, "max_bw": 100},
+    {"b": 257, "name": "28G mmWave", "duplex": "TDD", "f_low": 26500, "f_high": 29500, "nrarfcn_lo": 2054166, "nrarfcn_hi": 2104165, "max_bw": 400},
+    {"b": 258, "name": "26G mmWave", "duplex": "TDD", "f_low": 24250, "f_high": 27500, "nrarfcn_lo": 2016667, "nrarfcn_hi": 2070831, "max_bw": 400},
+    {"b": 260, "name": "39G mmWave", "duplex": "TDD", "f_low": 37000, "f_high": 40000, "nrarfcn_lo": 2229166, "nrarfcn_hi": 2279165, "max_bw": 400},
+    {"b": 261, "name": "28G mmWave", "duplex": "TDD", "f_low": 27500, "f_high": 28350, "nrarfcn_lo": 2070833, "nrarfcn_hi": 2084999, "max_bw": 400}
+  ],
+  "carriers": [
+    {
+      "id": "cmcc", "name": "中国移动", "short": "CMCC", "country": "CN", "mcc": "460",
+      "mnc": ["00", "02", "04", "07", "08"],
+      "spn": ["中国移动", "CHINA MOBILE", "CMCC", "China Mobile"],
+      "rank": [
+        {"rat": "NR", "band": 79, "bw": 100, "score": 100, "cov": 28, "role": "峰值层", "note": "4.9GHz 独有频段，单载波 100MHz，理论峰值最高；穿透与覆盖弱，主要部署在体育场/商圈/高密度热点"},
+        {"rat": "NR", "band": 41, "bw": 100, "score": 95, "cov": 58, "role": "容量主力", "note": "2.6GHz 160MHz 池内可开 100MHz 单载波或 2CC，现网覆盖最广的 5G 主力层；楼宇穿透优于 n79"},
+        {"rat": "NR", "band": 28, "bw": 30, "score": 54, "cov": 97, "role": "覆盖层", "note": "700MHz 黄金频段，与广电共建共享；带宽小、速率低，但单站覆盖半径最大，室内与郊区首选"},
+        {"rat": "LTE", "band": 41, "bw": 20, "score": 62, "cov": 55, "role": "LTE 容量", "note": "与 n41 动态频谱共享，5G 边缘回落到 B41"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 48, "cov": 72, "role": "LTE 主力", "note": "1800MHz，语音回落与 5G 锚点主力"},
+        {"rat": "LTE", "band": 8, "bw": 10, "score": 30, "cov": 90, "role": "LTE 覆盖", "note": "900MHz 广覆盖，VoLTE 兜底"},
+        {"rat": "LTE", "band": 39, "bw": 20, "score": 40, "cov": 60, "role": "LTE TDD", "note": "1900MHz TD-LTE 老频段，仍承担部分容量"},
+        {"rat": "LTE", "band": 38, "bw": 20, "score": 38, "cov": 55, "role": "LTE TDD", "note": "2600MHz 补充容量"},
+        {"rat": "LTE", "band": 40, "bw": 20, "score": 36, "cov": 45, "role": "室分", "note": "2300MHz 室内分布为主"},
+        {"rat": "LTE", "band": 34, "bw": 15, "score": 30, "cov": 55, "role": "老 TD", "note": "2010MHz 早期 TD-LTE"}
+      ],
+      "hint": {"fastest": "n79", "balanced": "n41", "coverage": "n28"}
+    },
+    {
+      "id": "cucc", "name": "中国联通", "short": "CUCC", "country": "CN", "mcc": "460",
+      "mnc": ["01", "06", "09"],
+      "spn": ["中国联通", "CHINA UNICOM", "CUCC", "China Unicom"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 96, "cov": 46, "role": "容量主力", "note": "3.5GHz 与电信共建共享 200MHz 池，单载波 100MHz，现网 5G 速率主力"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 56, "cov": 70, "role": "补充容量", "note": "2.1GHz 重耕，覆盖优于 n78，容量小"},
+        {"rat": "NR", "band": 8, "bw": 10, "score": 44, "cov": 93, "role": "覆盖层", "note": "900MHz 重耕，郊区与室内语音/低速数据"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz 主力 LTE 层，与 n78 做上下行互补"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 70, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 8, "bw": 10, "score": 28, "cov": 92, "role": "LTE 覆盖", "note": "900MHz 兜底"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n8"}
+    },
+    {
+      "id": "ctcc", "name": "中国电信", "short": "CTCC", "country": "CN", "mcc": "460",
+      "mnc": ["03", "05", "11"],
+      "spn": ["中国电信", "CHINA TELECOM", "CTCC", "China Telecom"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 96, "cov": 46, "role": "容量主力", "note": "3.5GHz 与联通共建共享，单载波 100MHz，5G 速率主力"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 56, "cov": 72, "role": "补充容量", "note": "2.1GHz 重耕，城区补容量、郊区和室内补覆盖"},
+        {"rat": "NR", "band": 5, "bw": 20, "score": 46, "cov": 95, "role": "覆盖层", "note": "800MHz 重耕，单站覆盖最远，农村与室内语音主力"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 70, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 5, "bw": 20, "score": 30, "cov": 95, "role": "LTE 覆盖", "note": "800MHz 广覆盖兜底"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n5"}
+    },
+    {
+      "id": "cbng", "name": "中国广电", "short": "CBN", "country": "CN", "mcc": "460",
+      "mnc": ["15"],
+      "spn": ["中国广电", "CHINA BROADNET", "CBN", "广电"],
+      "rank": [
+        {"rat": "NR", "band": 28, "bw": 30, "score": 54, "cov": 98, "role": "自有覆盖层", "note": "700MHz 独有 2×30MHz，覆盖半径最大；速率受带宽限制"},
+        {"rat": "NR", "band": 41, "bw": 100, "score": 95, "cov": 58, "role": "共享容量", "note": "与移动共建共享，实际速率取决于共享配额与优先级"},
+        {"rat": "NR", "band": 79, "bw": 100, "score": 98, "cov": 28, "role": "共享峰值", "note": "热点区域共享，覆盖极受限"},
+        {"rat": "LTE", "band": 28, "bw": 20, "score": 34, "cov": 96, "role": "LTE 覆盖", "note": "700MHz LTE"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 44, "cov": 72, "role": "共享 LTE", "note": "共享移动 LTE 锚点"}
+      ],
+      "hint": {"fastest": "n79", "balanced": "n41", "coverage": "n28"}
+    },
+    {
+      "id": "tmobile_us", "name": "T-Mobile US", "short": "TMO", "country": "US", "mcc": "310",
+      "mnc": ["160", "200", "210", "220", "230", "240", "250", "260", "270", "310", "490", "660", "800"],
+      "spn": ["T-Mobile", "TMO", "Metro"],
+      "rank": [
+        {"rat": "NR", "band": 41, "bw": 100, "score": 95, "cov": 55, "role": "容量主力", "note": "2.5GHz 近 200MHz 池，美国 5G UC 主力层"},
+        {"rat": "NR", "band": 261, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "28GHz 毫米波，峰值可达数 Gbps，覆盖仅数百米"},
+        {"rat": "NR", "band": 71, "bw": 20, "score": 52, "cov": 96, "role": "覆盖层", "note": "600MHz 广覆盖，室内与乡村主力"},
+        {"rat": "NR", "band": 25, "bw": 40, "score": 58, "cov": 70, "role": "补充容量", "note": "1900MHz"},
+        {"rat": "NR", "band": 66, "bw": 20, "score": 52, "cov": 68, "role": "补充容量", "note": "AWS 1700/2100"},
+        {"rat": "LTE", "band": 2, "bw": 20, "score": 44, "cov": 70, "role": "LTE", "note": "1900MHz"},
+        {"rat": "LTE", "band": 66, "bw": 20, "score": 48, "cov": 68, "role": "LTE 主力", "note": "AWS"},
+        {"rat": "LTE", "band": 12, "bw": 10, "score": 26, "cov": 90, "role": "LTE 覆盖", "note": "700MHz"},
+        {"rat": "LTE", "band": 71, "bw": 20, "score": 34, "cov": 95, "role": "LTE 覆盖", "note": "600MHz"}
+      ],
+      "hint": {"fastest": "n41", "balanced": "n41", "coverage": "n71"}
+    },
+    {
+      "id": "att_us", "name": "AT&T", "short": "AT&T", "country": "US", "mcc": "310",
+      "mnc": ["150", "170", "380", "410", "560", "680"],
+      "spn": ["AT&T", "Cingular"],
+      "rank": [
+        {"rat": "NR", "band": 77, "bw": 100, "score": 92, "cov": 48, "role": "容量主力", "note": "C-band 3.7GHz 80MHz + 3.45GHz DoD 40MHz"},
+        {"rat": "NR", "band": 260, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "39GHz，仅场馆/商圈"},
+        {"rat": "NR", "band": 5, "bw": 20, "score": 44, "cov": 94, "role": "覆盖层", "note": "850MHz"},
+        {"rat": "NR", "band": 66, "bw": 20, "score": 52, "cov": 68, "role": "补充容量", "note": "AWS"},
+        {"rat": "LTE", "band": 2, "bw": 20, "score": 44, "cov": 70, "role": "LTE", "note": "1900MHz"},
+        {"rat": "LTE", "band": 12, "bw": 10, "score": 26, "cov": 90, "role": "LTE 覆盖", "note": "700MHz"},
+        {"rat": "LTE", "band": 14, "bw": 10, "score": 26, "cov": 92, "role": "FirstNet", "note": "700MHz 公共安全专网"},
+        {"rat": "LTE", "band": 30, "bw": 10, "score": 30, "cov": 58, "role": "LTE", "note": "2300MHz WCS"},
+        {"rat": "LTE", "band": 46, "bw": 20, "score": 40, "cov": 30, "role": "LAA", "note": "5GHz 非授权频谱，辅助载波"}
+      ],
+      "hint": {"fastest": "n77", "balanced": "n77", "coverage": "n5"}
+    },
+    {
+      "id": "vzw_us", "name": "Verizon", "short": "VZW", "country": "US", "mcc": "311",
+      "mnc": ["480"],
+      "spn": ["Verizon", "Verizon Wireless"],
+      "rank": [
+        {"rat": "NR", "band": 77, "bw": 100, "score": 96, "cov": 48, "role": "容量主力", "note": "C-band 160MHz 池，单载波 100MHz，5G UW 主力"},
+        {"rat": "NR", "band": 261, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "28GHz，峰值最高、覆盖最小"},
+        {"rat": "NR", "band": 5, "bw": 20, "score": 44, "cov": 94, "role": "覆盖层", "note": "850MHz"},
+        {"rat": "NR", "band": 66, "bw": 20, "score": 52, "cov": 68, "role": "补充容量", "note": "AWS"},
+        {"rat": "LTE", "band": 13, "bw": 10, "score": 28, "cov": 95, "role": "LTE 覆盖", "note": "700MHz 主力覆盖层"},
+        {"rat": "LTE", "band": 2, "bw": 20, "score": 44, "cov": 70, "role": "LTE", "note": "1900MHz"},
+        {"rat": "LTE", "band": 66, "bw": 20, "score": 48, "cov": 68, "role": "LTE 主力", "note": "AWS"},
+        {"rat": "LTE", "band": 5, "bw": 10, "score": 26, "cov": 90, "role": "LTE", "note": "850MHz"}
+      ],
+      "hint": {"fastest": "n77", "balanced": "n77", "coverage": "n5"}
+    },
+    {
+      "id": "ee_uk", "name": "EE", "short": "EE", "country": "GB", "mcc": "234",
+      "mnc": ["30", "33", "34"],
+      "spn": ["EE", "BT", "Orange"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 50, "role": "容量主力", "note": "3.5GHz 3.4GHz+3.6GHz 组合"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "NR", "band": 3, "bw": 30, "score": 58, "cov": 74, "role": "补充容量", "note": "1800MHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 7, "bw": 20, "score": 44, "cov": 52, "role": "LTE", "note": "2600MHz"},
+        {"rat": "LTE", "band": 20, "bw": 20, "score": 30, "cov": 94, "role": "LTE 覆盖", "note": "800MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "vodafone_uk", "name": "Vodafone UK", "short": "VF", "country": "GB", "mcc": "234",
+      "mnc": ["15"],
+      "spn": ["Vodafone"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 50, "score": 82, "cov": 48, "role": "容量主力", "note": "3.5GHz 50MHz"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "NR", "band": 8, "bw": 10, "score": 44, "cov": 92, "role": "覆盖层", "note": "900MHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "LTE", "band": 1, "bw": 15, "score": 40, "cov": 72, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 7, "bw": 20, "score": 44, "cov": 52, "role": "LTE", "note": "2600MHz"},
+        {"rat": "LTE", "band": 20, "bw": 20, "score": 30, "cov": 94, "role": "LTE 覆盖", "note": "800MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "o2_uk", "name": "O2 UK", "short": "O2", "country": "GB", "mcc": "234",
+      "mnc": ["10"],
+      "spn": ["O2", "Telefonica"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 40, "score": 78, "cov": 48, "role": "容量主力", "note": "3.5GHz 40MHz"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 20, "bw": 20, "score": 30, "cov": 94, "role": "LTE 覆盖", "note": "800MHz"},
+        {"rat": "LTE", "band": 40, "bw": 20, "score": 34, "cov": 46, "role": "LTE", "note": "2300MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "three_uk", "name": "Three UK", "short": "3UK", "country": "GB", "mcc": "234",
+      "mnc": ["20"],
+      "spn": ["3", "Three", "Hutchison"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 48, "role": "容量主力", "note": "3.5GHz 100MHz，英国单载波带宽最大之一"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 20, "bw": 15, "score": 28, "cov": 94, "role": "LTE 覆盖", "note": "800MHz"},
+        {"rat": "LTE", "band": 32, "bw": 20, "score": 36, "cov": 60, "role": "SDL", "note": "1500MHz 下行补充载波"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "docomo_jp", "name": "NTT docomo", "short": "docomo", "country": "JP", "mcc": "440",
+      "mnc": ["10"],
+      "spn": ["docomo", "NTT DOCOMO"],
+      "rank": [
+        {"rat": "NR", "band": 79, "bw": 100, "score": 100, "cov": 30, "role": "峰值层", "note": "4.5GHz 100MHz，日本独有高频段，热点峰值最高"},
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 50, "role": "容量主力", "note": "3.7GHz"},
+        {"rat": "NR", "band": 77, "bw": 40, "score": 74, "cov": 52, "role": "容量", "note": "3.5GHz"},
+        {"rat": "NR", "band": 257, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "28GHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 72, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 19, "bw": 15, "score": 28, "cov": 92, "role": "LTE 覆盖", "note": "850MHz"},
+        {"rat": "LTE", "band": 21, "bw": 15, "score": 30, "cov": 80, "role": "LTE", "note": "1500MHz"},
+        {"rat": "LTE", "band": 42, "bw": 20, "score": 40, "cov": 30, "role": "LTE", "note": "3.5GHz"}
+      ],
+      "hint": {"fastest": "n79", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "kddi_jp", "name": "au (KDDI)", "short": "au", "country": "JP", "mcc": "440",
+      "mnc": ["50", "51", "52", "53", "54", "70", "71", "72", "73", "74", "75", "76", "77", "78", "79"],
+      "spn": ["au", "KDDI"],
+      "rank": [
+        {"rat": "NR", "band": 77, "bw": 100, "score": 90, "cov": 52, "role": "容量主力", "note": "3.5GHz 100MHz"},
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 50, "role": "容量主力", "note": "3.7GHz 与 3.5GHz 组合使用"},
+        {"rat": "NR", "band": 257, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "28GHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 72, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 18, "bw": 15, "score": 28, "cov": 92, "role": "LTE 覆盖", "note": "850MHz"},
+        {"rat": "LTE", "band": 26, "bw": 15, "score": 30, "cov": 92, "role": "LTE", "note": "850MHz 扩展"},
+        {"rat": "LTE", "band": 41, "bw": 20, "score": 40, "cov": 52, "role": "LTE", "note": "2.5GHz"}
+      ],
+      "hint": {"fastest": "n77", "balanced": "n77", "coverage": "n28"}
+    },
+    {
+      "id": "softbank_jp", "name": "SoftBank", "short": "SB", "country": "JP", "mcc": "440",
+      "mnc": ["20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39"],
+      "spn": ["SoftBank", "Softbank"],
+      "rank": [
+        {"rat": "NR", "band": 77, "bw": 100, "score": 90, "cov": 52, "role": "容量主力", "note": "3.5GHz 100MHz"},
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 50, "role": "容量", "note": "3.7GHz"},
+        {"rat": "NR", "band": 257, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "28GHz"},
+        {"rat": "NR", "band": 8, "bw": 10, "score": 44, "cov": 92, "role": "覆盖层", "note": "900MHz"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 72, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 8, "bw": 10, "score": 26, "cov": 92, "role": "LTE 覆盖", "note": "900MHz"},
+        {"rat": "LTE", "band": 41, "bw": 20, "score": 40, "cov": 52, "role": "LTE", "note": "2.5GHz"}
+      ],
+      "hint": {"fastest": "n77", "balanced": "n77", "coverage": "n8"}
+    },
+    {
+      "id": "skt_kr", "name": "SK Telecom", "short": "SKT", "country": "KR", "mcc": "450",
+      "mnc": ["05"],
+      "spn": ["SKT", "SK Telecom"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 50, "role": "容量主力", "note": "3.5GHz 100MHz，韩国 5G 主力"},
+        {"rat": "NR", "band": 257, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "28GHz"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 72, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 5, "bw": 10, "score": 26, "cov": 90, "role": "LTE 覆盖", "note": "850MHz"},
+        {"rat": "LTE", "band": 7, "bw": 20, "score": 44, "cov": 52, "role": "LTE", "note": "2600MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n1"}
+    },
+    {
+      "id": "kt_kr", "name": "KT", "short": "KT", "country": "KR", "mcc": "450",
+      "mnc": ["08"],
+      "spn": ["KT", "olleh"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 50, "role": "容量主力", "note": "3.5GHz 100MHz"},
+        {"rat": "NR", "band": 257, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "28GHz"},
+        {"rat": "NR", "band": 3, "bw": 30, "score": 58, "cov": 74, "role": "补充容量", "note": "1800MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 8, "bw": 10, "score": 26, "cov": 92, "role": "LTE 覆盖", "note": "900MHz"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 72, "role": "LTE", "note": "2100MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n3"}
+    },
+    {
+      "id": "lgu_kr", "name": "LG U+", "short": "LGU", "country": "KR", "mcc": "450",
+      "mnc": ["06"],
+      "spn": ["LG U+", "LGU+"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 50, "role": "容量主力", "note": "3.5GHz 100MHz"},
+        {"rat": "NR", "band": 257, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "28GHz"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 72, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 5, "bw": 10, "score": 26, "cov": 90, "role": "LTE 覆盖", "note": "850MHz"},
+        {"rat": "LTE", "band": 7, "bw": 20, "score": 44, "cov": 52, "role": "LTE", "note": "2600MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n1"}
+    },
+    {
+      "id": "jio_in", "name": "Reliance Jio", "short": "Jio", "country": "IN", "mcc": "404",
+      "mnc": ["12", "22", "82", "83", "84", "85", "86", "87", "88", "89"],
+      "spn": ["Jio", "Reliance Jio"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 90, "cov": 50, "role": "容量主力", "note": "3.5GHz 100MHz，印度 5G 主力（SA 组网）"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz，覆盖最好但带宽小"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "LTE", "band": 5, "bw": 10, "score": 26, "cov": 90, "role": "LTE 覆盖", "note": "850MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 40, "bw": 20, "score": 34, "cov": 46, "role": "LTE", "note": "2300MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "airtel_in", "name": "Airtel", "short": "Airtel", "country": "IN", "mcc": "404",
+      "mnc": ["10", "31", "40", "45", "49", "53", "70", "90", "92", "93", "94", "95", "96", "97", "98", "99"],
+      "spn": ["Airtel", "Bharti"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 90, "cov": 50, "role": "容量主力", "note": "3.5GHz 100MHz（NSA 为主）"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "NR", "band": 8, "bw": 10, "score": 44, "cov": 92, "role": "覆盖层", "note": "900MHz"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 72, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 40, "bw": 20, "score": 34, "cov": 46, "role": "LTE", "note": "2300MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n8"}
+    },
+    {
+      "id": "telekom_de", "name": "Telekom DE", "short": "DT", "country": "DE", "mcc": "262",
+      "mnc": ["01", "06"],
+      "spn": ["Telekom", "T-Mobile", "DT"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 90, "score": 88, "cov": 50, "role": "容量主力", "note": "3.5GHz 90MHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 8, "bw": 10, "score": 26, "cov": 92, "role": "LTE 覆盖", "note": "900MHz"},
+        {"rat": "LTE", "band": 20, "bw": 20, "score": 30, "cov": 94, "role": "LTE 覆盖", "note": "800MHz"},
+        {"rat": "LTE", "band": 32, "bw": 20, "score": 36, "cov": 60, "role": "SDL", "note": "1500MHz 下行"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "vodafone_de", "name": "Vodafone DE", "short": "VF DE", "country": "DE", "mcc": "262",
+      "mnc": ["02", "09"],
+      "spn": ["Vodafone"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 50, "score": 82, "cov": 50, "role": "容量主力", "note": "3.5GHz 50MHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 20, "bw": 20, "score": 30, "cov": 94, "role": "LTE 覆盖", "note": "800MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "o2_de", "name": "O2 DE", "short": "O2 DE", "country": "DE", "mcc": "262",
+      "mnc": ["03", "07", "08", "11", "22"],
+      "spn": ["O2", "Telefonica"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 70, "score": 86, "cov": 50, "role": "容量主力", "note": "3.5GHz 70MHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 20, "bw": 20, "score": 30, "cov": 94, "role": "LTE 覆盖", "note": "800MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "cmhk_hk", "name": "中国移动香港", "short": "CMHK", "country": "HK", "mcc": "454",
+      "mnc": ["12", "13"],
+      "spn": ["CMHK", "China Mobile Hong Kong", "中国移动香港"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 48, "role": "容量主力", "note": "3.5GHz 100MHz"},
+        {"rat": "NR", "band": 41, "bw": 100, "score": 95, "cov": 55, "role": "容量", "note": "2.5GHz"},
+        {"rat": "NR", "band": 77, "bw": 40, "score": 74, "cov": 50, "role": "容量", "note": "3.3GHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "NR", "band": 257, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "28GHz 热点"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 72, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 8, "bw": 10, "score": 26, "cov": 92, "role": "LTE 覆盖", "note": "900MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "csl_hk", "name": "csl / 1O1O", "short": "csl", "country": "HK", "mcc": "454",
+      "mnc": ["00", "02", "18"],
+      "spn": ["csl", "1O1O", "HKT"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 48, "role": "容量主力", "note": "3.5GHz 100MHz"},
+        {"rat": "NR", "band": 41, "bw": 80, "score": 88, "cov": 55, "role": "容量", "note": "2.5GHz"},
+        {"rat": "NR", "band": 77, "bw": 40, "score": 74, "cov": 50, "role": "容量", "note": "3.3GHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 72, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 8, "bw": 10, "score": 26, "cov": 92, "role": "LTE 覆盖", "note": "900MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "cht_tw", "name": "中华电信", "short": "CHT", "country": "TW", "mcc": "466",
+      "mnc": ["92", "97"],
+      "spn": ["中华电信", "Chunghwa Telecom", "CHT"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 90, "score": 88, "cov": 50, "role": "容量主力", "note": "3.5GHz 90MHz（台湾 5G 主力段）"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "NR", "band": 257, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "28GHz"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 72, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 8, "bw": 10, "score": 26, "cov": 92, "role": "LTE 覆盖", "note": "900MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "telstra_au", "name": "Telstra", "short": "Telstra", "country": "AU", "mcc": "505",
+      "mnc": ["01", "11", "71", "72"],
+      "spn": ["Telstra"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 48, "role": "容量主力", "note": "3.5GHz 100MHz"},
+        {"rat": "NR", "band": 26, "bw": 20, "score": 44, "cov": 92, "role": "覆盖层", "note": "850MHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "NR", "band": 5, "bw": 20, "score": 44, "cov": 92, "role": "覆盖层", "note": "850MHz"},
+        {"rat": "LTE", "band": 1, "bw": 20, "score": 44, "cov": 72, "role": "LTE", "note": "2100MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 28, "bw": 20, "score": 32, "cov": 94, "role": "LTE 覆盖", "note": "700MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n26"}
+    },
+    {
+      "id": "rogers_ca", "name": "Rogers", "short": "Rogers", "country": "CA", "mcc": "302",
+      "mnc": ["720", "721", "722"],
+      "spn": ["Rogers", "Rogers Wireless"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 48, "role": "容量主力", "note": "3.5GHz 100MHz"},
+        {"rat": "NR", "band": 71, "bw": 20, "score": 52, "cov": 96, "role": "覆盖层", "note": "600MHz"},
+        {"rat": "NR", "band": 41, "bw": 20, "score": 62, "cov": 55, "role": "补充容量", "note": "2.5GHz"},
+        {"rat": "NR", "band": 5, "bw": 20, "score": 44, "cov": 92, "role": "覆盖层", "note": "850MHz"},
+        {"rat": "LTE", "band": 4, "bw": 20, "score": 48, "cov": 68, "role": "LTE 主力", "note": "AWS"},
+        {"rat": "LTE", "band": 7, "bw": 20, "score": 44, "cov": 52, "role": "LTE", "note": "2600MHz"},
+        {"rat": "LTE", "band": 12, "bw": 10, "score": 26, "cov": 90, "role": "LTE 覆盖", "note": "700MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n71"}
+    },
+    {
+      "id": "singtel_sg", "name": "Singtel", "short": "Singtel", "country": "SG", "mcc": "525",
+      "mnc": ["01", "02"],
+      "spn": ["Singtel", "SingTel"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 92, "cov": 45, "role": "容量主力", "note": "3.5GHz 100MHz（新加坡 SA 组网）"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "NR", "band": 257, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "28GHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 8, "bw": 10, "score": 26, "cov": 92, "role": "LTE 覆盖", "note": "900MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "orange_fr", "name": "Orange FR", "short": "Orange", "country": "FR", "mcc": "208",
+      "mnc": ["01", "02"],
+      "spn": ["Orange", "Orange F"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 90, "cov": 48, "role": "容量主力", "note": "3.5GHz 100MHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "NR", "band": 1, "bw": 20, "score": 54, "cov": 72, "role": "补充容量", "note": "2100MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 7, "bw": 20, "score": 44, "cov": 52, "role": "LTE", "note": "2600MHz"},
+        {"rat": "LTE", "band": 20, "bw": 20, "score": 30, "cov": 94, "role": "LTE 覆盖", "note": "800MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "stc_sa", "name": "STC", "short": "STC", "country": "SA", "mcc": "420",
+      "mnc": ["01"],
+      "spn": ["STC", "Al Jawal"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 90, "cov": 46, "role": "容量主力", "note": "3.5GHz 100MHz"},
+        {"rat": "NR", "band": 41, "bw": 100, "score": 95, "cov": 55, "role": "容量", "note": "2.5GHz TDD"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "NR", "band": 257, "bw": 400, "score": 100, "cov": 8, "role": "mmWave", "note": "26GHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 8, "bw": 10, "score": 26, "cov": 92, "role": "LTE 覆盖", "note": "900MHz"}
+      ],
+      "hint": {"fastest": "n41", "balanced": "n78", "coverage": "n28"}
+    },
+    {
+      "id": "vivo_br", "name": "Vivo BR", "short": "Vivo", "country": "BR", "mcc": "724",
+      "mnc": ["06", "10", "11", "23"],
+      "spn": ["Vivo", "Telefonica Brasil"],
+      "rank": [
+        {"rat": "NR", "band": 78, "bw": 100, "score": 90, "cov": 48, "role": "容量主力", "note": "3.5GHz 100MHz"},
+        {"rat": "NR", "band": 7, "bw": 20, "score": 56, "cov": 52, "role": "补充容量", "note": "2600MHz"},
+        {"rat": "NR", "band": 28, "bw": 20, "score": 48, "cov": 94, "role": "覆盖层", "note": "700MHz"},
+        {"rat": "LTE", "band": 3, "bw": 20, "score": 50, "cov": 74, "role": "LTE 主力", "note": "1800MHz"},
+        {"rat": "LTE", "band": 7, "bw": 20, "score": 44, "cov": 52, "role": "LTE", "note": "2600MHz"},
+        {"rat": "LTE", "band": 28, "bw": 20, "score": 32, "cov": 94, "role": "LTE 覆盖", "note": "700MHz"}
+      ],
+      "hint": {"fastest": "n78", "balanced": "n78", "coverage": "n28"}
+    }
+  ],
+  "generic": {
+    "note": "未收录的 PLMN 使用以下默认偏好：NR 优先 n78/n41/n1/n3/n28，LTE 优先 B3/B1/B7/B20/B28；再按实测速率排序",
+    "nr": [78, 41, 1, 3, 28, 5, 8, 66, 71, 77, 79, 257, 260, 261],
+    "lte": [3, 1, 7, 20, 28, 5, 8, 2, 4, 66, 40, 41]
+  }
+}
